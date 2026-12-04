@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="984NZTW3NUOgImzFc2e4CQ" Reference="KzB0r_nyAkqxiFHL-3QVnw/ZJ1bBZ-710e3csfrKtfBnA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="icaionlineregistration.org/BatchForFeedbackCovid.aspx" DesignTimeRectangle="1172, 468, 13, 13" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='radio' tag='INPUT' class='' aaname='Excellent' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="04876a75-b227-4244-a00b-3c9acf543efd" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ICAI' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="1188, 468, 57, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='LABEL' class='' aaname='Excellent' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Excellent' /&gt;" Guid="1c7e5971-d893-4ae8-8bea-2b08e92196be" SearchSteps="FuzzySelector" />
+          <Target DesignTimeRectangle="1163, 296, 222, 96" ElementType="TableHeader" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl aaname='Formal attire of the Faculty (Overall formal appearance of faculty)' type='' tag='TH' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Formal attire of the Faculty (Overall formal appearance of faculty)' /&gt;" Guid="53b39693-ee40-425a-bf5c-4a692cc79883" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="8c2087221bc6eda55ca1e0d1841107ab.jpg" xmlns="">0hOSBS_gifk2vRfOWUfny4w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

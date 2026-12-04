@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-ZleSGHuIE2kQySpEExAMQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="99d42ff6-50c9-4b36-8457-fae920be1f01" CvElementArea="439, 115, 408, 21" CvType="InputBox" DesignTimeRectangle="439, 115, 408, 21" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="1e17ee8b-03d0-4f06-9130-eda98e7991f2" ScopeSelectorArgument="&lt;wnd app='tally.exe' cls='Ganeshji' title='TallyPrime' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="99d42ff6-50c9-4b36-8457-fae920be1f01" CvTextArea="588, 91, 106, 18" CvTextArgument="Select Company" CvType="Text" DesignTimeRectangle="588, 91, 106, 18" ElementType="Text" Guid="4955b8b5-ef89-454f-aec0-925bd3c47c44" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="c932e11fb1134ddde09e0dde9bc6fabe.jpg" xmlns="">0pdLi4xueREGMEYz3wzj8Ug</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "SPAN",
+  "Type": "Element",
+  "TaxonomyType": "Container",
+  "Id": "72zcRreReUiswr7PEiKaqw",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/72zcRreReUiswr7PEiKaqw",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/Mk28BEFiBU60alGoLdOHHA",
+  "Created": "2026-11-27T09:37:03.2822316Z",
+  "Updated": "2026-11-27T09:37:03.2822316Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Name": "visibility_off",
+  "Type": "Element",
+  "TaxonomyType": "Password",
+  "Id": "vtf3DI8LUEmvrWYzhMHS9A",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/vtf3DI8LUEmvrWYzhMHS9A",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/Mk28BEFiBU60alGoLdOHHA",
+  "Created": "2026-11-27T09:20:32.4571948Z",
+  "Updated": "2026-11-27T09:20:32.4571948Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

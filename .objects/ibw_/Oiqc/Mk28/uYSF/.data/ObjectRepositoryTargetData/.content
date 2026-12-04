@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="8USFeU3p3EqlACmcAFXghw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ais.insight.gov.in/complianceportal/ais/instructions" DesignTimeRectangle="1055, 365, 285, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='BUTTON' type='button ' /&gt;" Guid="147039ca-270e-4782-a92d-328d00543554" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Compliance Portal' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="fe2658aa8ff35f758416571a5adc9de6.jpg" xmlns="">0yvS3XRTj3km3cZA7W09Log</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

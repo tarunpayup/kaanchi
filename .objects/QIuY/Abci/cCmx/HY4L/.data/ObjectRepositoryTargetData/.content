@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mjq2WjtYH0mCf7C9q1BAHg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/forms/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/viewform" DesignTimeRectangle="426, 421, 295, 40" ElementType="InputBox" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;div&amp;gt;div&amp;gt;form&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div' idx='37' tag='DIV' /&gt;" Guid="b994d1e6-3865-4701-9ca6-6d79038ff1e0" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Client Data' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="8576fe3d8b1768ccdb7fc3927345a406.jpg" xmlns="">01PWV0tR7VUaXryWNUwZ65g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">NativeTrigger</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

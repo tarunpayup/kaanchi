@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="tLdTH9X85EamA9dIxJDsXg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="0, 0, 1440, 852" FilePath="C:\Program Files\TallyPrime\tally.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAQbSURBVFhHvVjtT1NnFOcv2BzCpk7jyxzxZVOHb9EtWZa4GBPjB+M+uDn3ackSv+myD9PEL8aX+EkTjVEo8g4KqDg3FLrRS1+htLy0VMRKsbQFC221FGlp+1vOU27tvZTeWyQ8yS+5t/c8z/md85xznvM0J0/BFeYpOGWegpvOU3BYJERndBbmzDyIBRYLSiIQSfMhiaUKDrnFmUEy4nkyESEC4h8FKKjS4as7BmybA1trDSio1GHZ7TZ8VKxihMRrZEJGAvklHG5aXXCHwnAGp9JiKPgWVt8EHjnG8Id2AFtqDcgtVs1aay5kJPBxCYd6+yvIHbE40Ds+gZ+aLbPWmguSBOqyIMCP0ckwjj6xyPJE1gQmp2N4MOhFeb+H4c7zUfT7Q4gLpACT9w02VeuxVCImsiYwEgpjV10HCzg++rffbcd/Lr9ALhqP4zfVUyyR8MK8COyu6xC498MiFX5usSJMQZAybliGJbNiQQiQN7693wn/1LRAlrYnP826C0KAlPJy5IEjTb14G40JZEtsbskilTUBivBv7hlZ4VlRqsbKUjX21BvxxDkukKPN+F0zICCaDlkTCEdj0I+8xr/DPoY2t58VJHEWUGZQcC54DMgZvqlp/Npqk1S+4AQo9XrGgvhF2ScZfPMmEInFYfOH0D0WZOjyBtk2UFE6wfVjc7VeVgXkkTUByoLvHpiwtlyDzyq0WFehxaoyNZOnoiNV+cTImgCdjDvuticrIQ/xXLmYF4GdLLrlu1mMVMKLTuCTkjasKdckg3RRCdC20TFd1OdiRYx+kyQgbkjehwBZTdlyyeRIzs9IgCYcV1px0eTA+U4HLnQ68KfejvWVWsnAe9fMqpjldF58WaNH++hr7Gs044OiVvYtIwECv0AqZitSYUlRAvS+/HYb1ldosa3WwM6N/Q/NOPioG+eMg+jzTeDHZgu+bzRjb4NRmoAYpIBIkDJ6pzrwdYMRx1qsONv+AgqbmzWoKrcfWk8Aak8AKpefnRuvJiOw+UJocfrAuf3QeALyCFBxoSJDLiWF+xpNOKUZQNlTD1pdCUX/DI3hVp8Lpw12HG+xMqupc6K2bG2Fhj2bvUH88LiXnaC0jV/U6OcmwCul5801etbpXrcMM4XEvHZgFKf1dhz6u5u14p+WqhNzZrYicUdIVEZ6P9psgW4kgM8rtcnLDH0TEODdSwIbqnSszSKXkoXktsvmIRxu6mFWUYa8UzTbgFQQkas9TnbHEAcvEYjw1pIVB/7qwpWel8xK5bCPBQ4FzOoyTTIIs6n3pJDOCjKAMoqPnRlEcvIVnHJjtY51sA8HvdCOBHCt18lcu7o8RWmaxeWA5tE6JzXPsLFKJyavzNlV11HY9HJc2eUNRs8Y7Oy+x3tkvkrTQXSJpb8C2PX8f6EkGODavewuAAAAAElFTkSuQmCC" Selector="&lt;wnd app='tally.exe' cls='Ganeshji' title='TallyPrime' /&gt;" Version="V3">
+      <TargetApp.SapInfo>
+        <SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="None" />
+      </TargetApp.SapInfo>
+      <imageRef attrName="InformativeScreenshot" originalValue="49d00fbf51c0dc8076c13fae57042726.jpg" xmlns="">00d3qGg4StEyqOOcI7xzFKg</imageRef>
+    </TargetApp>
+    <NInteractionMode x:Key="InteractionMode">HardwareEvents</NInteractionMode>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

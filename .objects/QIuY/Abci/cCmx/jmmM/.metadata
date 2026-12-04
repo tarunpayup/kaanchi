@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Your answer",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "jmmM74PYHEuT4GF5dUiXYA",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/jmmM74PYHEuT4GF5dUiXYA",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/cCmxEskm0UegpnbEFPh_7w",
+  "Created": "2026-11-27T09:57:43.4812828Z",
+  "Updated": "2026-11-27T09:57:43.4812828Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

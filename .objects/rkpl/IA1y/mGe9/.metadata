@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome ICAI  Login Page",
+  "Type": "Screen",
+  "Id": "mGe9YmN5GEOFIeVgyfNw9Q",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/mGe9YmN5GEOFIeVgyfNw9Q",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/IA1yb9fD606lbH8wwIxwhg",
+  "Created": "2026-12-03T10:07:43.6077194Z",
+  "Updated": "2026-12-03T10:07:43.6077194Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

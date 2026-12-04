@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="N0mnzslJ00iez043HC4kJg" Reference="KzB0r_nyAkqxiFHL-3QVnw/yBFsQt0kZUO1VQNilRgNlQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="eportal.incometax.gov.in/iec/foservices" DesignTimeRectangle="578, 425, 312, 51" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='View ATS (TDS/TCS) from TY 2026-27' aria-role='menuitem' parentid='mat-menu-panel-29' tag='BUTTON' /&gt;" Guid="0994d9b0-630d-4b83-a3a9-66e30ab50708" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.38051007004795223' title='Income Tax Portal, Government of India File Income Tax Return' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="de492006c51e316b5137f9268e873e8c.jpg" xmlns="">0KOPn-pCedkG7_3mLqxwIFw</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

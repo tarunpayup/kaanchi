@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="OOXoqU6kKkyicERvsGsakg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="eportal.incometax.gov.in/iec/foservices" DesignTimeRectangle="203, 739, 337, 40" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;app-root&amp;gt;div&amp;gt;div&amp;gt;app-login&amp;gt;div&amp;gt;app-password-page&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;mat-form-field&amp;gt;div' parentid='maincontentid' tag='DIV' /&gt;" Guid="568ce73f-6978-459c-8a71-69ee81bb4914" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.5998674980346383' title='Income Tax Portal, Government of India Password Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="2f23027fcbfcae6e1615281efd00e8b9.jpg" xmlns="">0X6BZmER-DkOe5AG2R9spDQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

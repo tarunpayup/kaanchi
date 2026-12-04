@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="TwUD5PgmaUuu0YciWZhENQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="docs.google.com/forms/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/viewform" DesignTimeRectangle="426, 435, 295, 24" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='7' tag='INPUT' type='text' /&gt;" Guid="56805980-3bbe-4ef2-96b0-71f6b983b9a4" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Client Data' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="0a359cefc3358aac252fd61fd8958324.jpg" xmlns="">0YtqG-tOw10KtV2GaCuXSXg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

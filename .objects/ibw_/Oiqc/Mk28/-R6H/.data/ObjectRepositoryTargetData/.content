@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="1VJ67sfn6E2xAsr9nxXZTw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="traces.tdscpc.gov.in/auth/form26As/form26AsAtsScreen" CVScreenId="6cf370ce-ecec-45d6-b333-3b70f636d468" CvElementArea="324, 430, 423, 50" CvType="InputBox" DesignTimeRectangle="324, 430, 423, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="239d4edc-ddb8-48db-998e-7ade63696997" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TDS Reconciliation Analysis and Correction Enabling System' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="6cf370ce-ecec-45d6-b333-3b70f636d468" CvTextArea="341, 447, 54, 14" CvTextArgument="2026-27" CvType="Text" DesignTimeRectangle="341, 447, 54, 15" ElementType="Text" Guid="1da99d4e-9bed-46fb-834b-206d69be33fa" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="e6c05d68b05e69320d9233626396cfd2.jpg" xmlns="">0Wyx1dcTax0-ch4MgX8legQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

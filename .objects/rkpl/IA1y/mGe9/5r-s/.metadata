@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Advanced (ICITSS) MCS C…",
+  "Type": "Element",
+  "TaxonomyType": "Dropdown",
+  "Id": "5r-sqHhNbEGyJWMPq0lf9g",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/5r-sqHhNbEGyJWMPq0lf9g",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/mGe9YmN5GEOFIeVgyfNw9Q",
+  "Created": "2026-12-03T10:16:21.9486789Z",
+  "Updated": "2026-12-03T10:16:21.9486789Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

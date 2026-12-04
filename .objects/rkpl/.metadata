@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome ICAI  Login Page",
+  "Type": "App",
+  "Id": "rkplKYhkwUufya3gQEjgVA",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/rkplKYhkwUufya3gQEjgVA",
+  "Created": "2026-12-03T10:07:43.520246Z",
+  "Updated": "2026-12-03T10:07:43.520246Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

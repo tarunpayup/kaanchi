@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="vvCJTFbvgka9TRPDKN_TfA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="traces.tdscpc.gov.in/auth/form26As/form26AsAtsScreen" CVScreenId="87ac156a-45a7-4ca6-b0a6-94366b6c7e2c" CvElementArea="327, 386, 419, 40" CvType="InputBox" DesignTimeRectangle="326, 386, 420, 40" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="282db4ee-939e-4843-97a8-aafab393c37a" IsResponsive="True" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TDS Reconciliation Analysis and Correction Enabling System' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="87ac156a-45a7-4ca6-b0a6-94366b6c7e2c" CvTextArea="325, 362, 65, 14" CvTextArgument="Tax Year *" CvType="Text" DesignTimeRectangle="325, 362, 65, 14" ElementType="Text" Guid="56ebf383-0d93-429e-94f6-7d8ebde72704" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="f275e1d0e33c12debe9caa25b4be232b.jpg" xmlns="">08ze5FRTtrUK2OHAMRKwV_Q</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

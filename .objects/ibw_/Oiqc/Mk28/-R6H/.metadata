@@ -1,0 +1,14 @@
+﻿{
+  "Name": "2026-27",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "-R6Hp8o4r0qqJGXCI-YTsw",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/-R6Hp8o4r0qqJGXCI-YTsw",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/Mk28BEFiBU60alGoLdOHHA",
+  "Created": "2026-11-27T10:28:06.2428521Z",
+  "Updated": "2026-11-27T10:28:06.2428521Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

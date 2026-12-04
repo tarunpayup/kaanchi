@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Income Tax Portal, Government of India",
+  "Type": "Screen",
+  "Id": "QBicJLlEr0eOKT3azYW4fQ",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/QBicJLlEr0eOKT3azYW4fQ",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/3nI5zhJJAUicC-a3QXKB2g",
+  "Created": "2026-11-27T09:02:59.3910053Z",
+  "Updated": "2026-11-27T09:02:59.3910053Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

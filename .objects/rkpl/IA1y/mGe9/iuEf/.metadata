@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT log_btn",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "iuEfVTonJEizEloECy4cgw",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/iuEfVTonJEizEloECy4cgw",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/mGe9YmN5GEOFIeVgyfNw9Q",
+  "Created": "2026-12-03T10:12:33.1283757Z",
+  "Updated": "2026-12-03T10:12:33.1283757Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

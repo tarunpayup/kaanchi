@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Tax Year ",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "XoaYO2ZnqEuN6P2XAn_U3w",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/XoaYO2ZnqEuN6P2XAn_U3w",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/Mk28BEFiBU60alGoLdOHHA",
+  "Created": "2026-11-27T10:26:55.0773962Z",
+  "Updated": "2026-11-27T10:26:55.0773962Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,13 @@
+﻿{
+  "Name": "TallyPrime",
+  "Type": "Screen",
+  "Id": "2Hv9TCUbm0aQPMolYZcF5g",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/2Hv9TCUbm0aQPMolYZcF5g",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/aCezp34xg0KNCEwTxa9q4Q",
+  "Created": "2026-12-03T06:11:08.9085361Z",
+  "Updated": "2026-12-03T06:11:08.9085361Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

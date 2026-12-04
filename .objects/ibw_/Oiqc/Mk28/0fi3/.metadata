@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Cancel",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "0fi3FF82aUGzj5WZcRePkA",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/0fi3FF82aUGzj5WZcRePkA",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/Mk28BEFiBU60alGoLdOHHA",
+  "Created": "2026-11-27T10:25:32.7600679Z",
+  "Updated": "2026-11-27T10:25:32.7600679Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

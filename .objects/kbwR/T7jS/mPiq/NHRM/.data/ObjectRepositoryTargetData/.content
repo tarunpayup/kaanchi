@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="RwIiVv2f1k2UPGI_IwNg1A" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="traces.tdscpc.gov.in/auth/form26As/form-page-comp-screen" CVScreenId="067fec7e-c67c-47de-be09-97868c4a1c58" CvElementArea="1274, 267, 127, 38" CvTextArea="1316, 277, 69, 14" CvTextArgument="Download" CvType="Button" DesignTimeRectangle="1274, 267, 127, 38" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="dd9dadaa-434e-47b7-bc14-e61409f75770" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TDS Reconciliation Analysis and Correction Enabling System' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="ca7f246cb9c3a0dfc65b25eecd920959.jpg" xmlns="">0iokSUKZT-0O5zgnKE4sO5g</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

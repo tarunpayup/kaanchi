@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Close",
+  "Type": "Element",
+  "Id": "tMJeDsG7MEWVJpAX2O4cRw",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/tMJeDsG7MEWVJpAX2O4cRw",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/mPiqP17bOEaTG9o4XapR3Q",
+  "Created": "2026-11-27T09:46:29.9391088Z",
+  "Updated": "2026-11-27T09:46:29.9391088Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

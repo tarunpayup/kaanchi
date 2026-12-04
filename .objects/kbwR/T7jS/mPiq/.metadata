@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome TDS Reconciliation Analysis and Correc",
+  "Type": "Screen",
+  "Id": "mPiqP17bOEaTG9o4XapR3Q",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/mPiqP17bOEaTG9o4XapR3Q",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/T7jSb0DZrEOIcA9UlH3bAA",
+  "Created": "2026-11-27T09:45:17.2574775Z",
+  "Updated": "2026-11-27T09:45:17.2574775Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

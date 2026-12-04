@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="Totx8a0zbk2SqXfvw_sySA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="incometax.gov.in/iec/foportal" DesignTimeRectangle="1177, 180, 64, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Login' tag='A' /&gt;" Guid="9b63f997-c436-4905-888e-9f24a5b21e3e" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.7398756641537299' title='Home | Income Tax Department' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="3e69169424c891f5a7756eae6eaf24e7.jpg" xmlns="">0-WdsogG6EEKRPhJa-zj_zQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

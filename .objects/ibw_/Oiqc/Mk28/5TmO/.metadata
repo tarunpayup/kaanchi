@@ -1,0 +1,14 @@
+﻿{
+  "Name": "AIS",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "5TmOXPx6t0ys4gkvfhZPoQ",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/5TmOXPx6t0ys4gkvfhZPoQ",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/Mk28BEFiBU60alGoLdOHHA",
+  "Created": "2026-11-27T09:23:21.085325Z",
+  "Updated": "2026-11-27T09:23:21.085325Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

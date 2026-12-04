@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Compliance Portal",
+  "Type": "Screen",
+  "Id": "D3fLOOnnaECqhBgaDQjHkQ",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/D3fLOOnnaECqhBgaDQjHkQ",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/iDtkC64zcU-lKfccdIWtCQ",
+  "Created": "2026-11-27T09:32:42.1601236Z",
+  "Updated": "2026-11-27T09:32:42.1601236Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

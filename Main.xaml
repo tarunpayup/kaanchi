@@ -1,0 +1,851 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:av="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ue="clr-namespace:UiPath.Excel;assembly=UiPath.Excel.Activities" xmlns:ueab="clr-namespace:UiPath.Excel.Activities.Business;assembly=UiPath.Excel.Activities" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>Windows.Win32.Foundation</x:String>
+      <x:String>Windows.Win32.Graphics.GdiPlus</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Services.RuntimeAnalyze.Contracts</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>UiPath.UIAutomationNext.Contracts</x:String>
+      <x:String>System.Security</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>UiPath.UIAutomationNext.Triggers</x:String>
+      <x:String>UiPath.Platform.Triggers</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities.Triggers</x:String>
+      <x:String>UiPath.Platform.Triggers.Scope</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.CV</x:String>
+      <x:String>UiPath.Excel</x:String>
+      <x:String>UiPath.Excel.Model</x:String>
+      <x:String>UiPath.Excel.Activities.Business</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.Shared.Activities.Business</x:String>
+      <x:String>UiPath.Semantic.Activities</x:String>
+      <x:String>System.Numerics</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities.Design</AssemblyReference>
+      <AssemblyReference>NPOI.Core</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Excel.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.Runtime.InteropServices</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.Excel</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="872,397.65666666666664" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Flowchart sap:VirtualizedContainerService.HintSize="872,398" sap2010:WorkflowViewState.IdRef="Flowchart_1">
+      <sap:WorkflowViewStateService.ViewState>
+        <scg:Dictionary x:TypeArguments="x:String, x:Object">
+          <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+          <x:Boolean x:Key="IsPinned">False</x:Boolean>
+          <av:Point x:Key="ShapeLocation">295,105</av:Point>
+          <av:Size x:Key="ShapeSize">50,50</av:Size>
+          <av:PointCollection x:Key="ConnectorLocation">345,130 375,130 375,60 525,60</av:PointCollection>
+        </scg:Dictionary>
+      </sap:WorkflowViewStateService.ViewState>
+      <Flowchart.StartNode>
+        <x:Reference>__ReferenceID0</x:Reference>
+      </Flowchart.StartNode>
+      <FlowStep>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <av:Point x:Key="ShapeLocation">235,225</av:Point>
+            <av:Size x:Key="ShapeSize">110,70</av:Size>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <Sequence DisplayName="Income Tax" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_2">
+          <Sequence.Variables>
+            <Variable x:TypeArguments="x:String" Name="Username" />
+          </Sequence.Variables>
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Home  Income Tax Department" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="616,4436" sap2010:WorkflowViewState.IdRef="NApplicationCard_2" InteractionMode="DebuggerApi" ScopeGuid="b9870684-f2d1-4b5a-8891-de97f07c35ea" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,4241" sap2010:WorkflowViewState.IdRef="Sequence_4">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="452,123" sap2010:WorkflowViewState.IdRef="Delay_3" />
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Login'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_1" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b9870684-f2d1-4b5a-8891-de97f07c35ea" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="incometax.gov.in/iec/foportal" ContentHash="Totx8a0zbk2SqXfvw_sySA" DesignTimeRectangle="1177, 180, 64, 30" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-label='Login' tag='A' /&gt;" Guid="9b63f997-c436-4905-888e-9f24a5b21e3e" InformativeScreenshot="3e69169424c891f5a7756eae6eaf24e7.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/_0xarg3MIEOioZ8g7M5PlA" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.7398756641537299' title='Home | Income Tax Department' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="452,123" sap2010:WorkflowViewState.IdRef="Delay_4" />
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'DIV'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,246" sap2010:WorkflowViewState.IdRef="NTypeInto_1" InteractionMode="SameAsCard" ScopeIdentifier="b9870684-f2d1-4b5a-8891-de97f07c35ea" Text="EHPPG6738D" Version="V5">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable BrowserURL="eportal.incometax.gov.in/iec/foservices" ContentHash="MySz4_XXv0-sjhqZmT3mrg" DesignTimeRectangle="203, 511, 337, 40" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;app-root&amp;gt;div&amp;gt;div&amp;gt;app-login&amp;gt;div&amp;gt;app-login-page&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;mat-form-field&amp;gt;div' parentid='maincontentid' tag='DIV' /&gt;" Guid="dbfb5fce-8ab9-432f-9a99-559e8476a77b" InformativeScreenshot="9c3ca77a07cc75eb4dd853c63eaf29bf.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/L_qBVOOCl0u05GR9ztLTzg" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.7398756641537299' title='Income Tax Portal, Government of India Login Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NTypeInto.Target>
+                    <uix:NTypeInto.VerifyOptions>
+                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      </uix:VerifyExecutionTypeIntoOptions>
+                    </uix:NTypeInto.VerifyOptions>
+                  </uix:NTypeInto>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Continue'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_2" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b9870684-f2d1-4b5a-8891-de97f07c35ea" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="eportal.incometax.gov.in/iec/foservices" ContentHash="fUGSytr65kWJ-8WL-K-Odg" DesignTimeRectangle="203, 588, 337, 46" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl parentid='maincontentid' tag='BUTTON' type='' class='large-button-primary width marTop16' aaname=' Continue ' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Continue' /&gt;" Guid="37a22560-a81e-4e88-902b-e3587df8f851" InformativeScreenshot="a592cdb1c5a3306900daee20bbfde3ba.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/zwEGtbEROUurxxP-skiErQ" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.4205176102179775' title='Income Tax Portal, Government of India Login Page' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target DesignTimeRectangle="328, 601, 87, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl aaname=' Continue ' parentid='maincontentid' tag='SPAN' type='' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Continue' /&gt;" Guid="633bbc50-1eaa-40ff-ad6c-303472b733ff" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="452,123" sap2010:WorkflowViewState.IdRef="Delay_6" />
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'svg'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_3" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b9870684-f2d1-4b5a-8891-de97f07c35ea" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="eportal.incometax.gov.in/iec/foservices" ContentHash="rJtvpk1orkybWaaXOX9tOQ" DesignTimeRectangle="207, 611, 14, 14" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl parentid='passwordCheckBox' tag='svg' /&gt;" Guid="1d965fa2-07e1-4f99-aa31-4762b1f8b1c4" InformativeScreenshot="995b1f56e9968a6341930956191e5a22.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/AJn3v7zBSEC8wGoKTultng" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.5998674980346383' title='Income Tax Portal, Government of India Password Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'visibility_off'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,246" sap2010:WorkflowViewState.IdRef="NTypeInto_2" InteractionMode="SameAsCard" ScopeIdentifier="b9870684-f2d1-4b5a-8891-de97f07c35ea" Text="India@24x7" Version="V5">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable BrowserURL="eportal.incometax.gov.in/iec/foservices" ContentHash="OOXoqU6kKkyicERvsGsakg" DesignTimeRectangle="203, 739, 337, 40" ElementType="InputBoxPassword" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl css-selector='body&amp;gt;app-root&amp;gt;div&amp;gt;div&amp;gt;app-login&amp;gt;div&amp;gt;app-password-page&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;div&amp;gt;mat-form-field&amp;gt;div' parentid='maincontentid' tag='DIV' /&gt;" Guid="568ce73f-6978-459c-8a71-69ee81bb4914" InformativeScreenshot="2f23027fcbfcae6e1615281efd00e8b9.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/vtf3DI8LUEmvrWYzhMHS9A" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.5998674980346383' title='Income Tax Portal, Government of India Password Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NTypeInto.Target>
+                    <uix:NTypeInto.VerifyOptions>
+                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                          <InArgument x:TypeArguments="x:Boolean" />
+                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                          <InArgument x:TypeArguments="x:Double" />
+                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                      </uix:VerifyExecutionTypeIntoOptions>
+                    </uix:NTypeInto.VerifyOptions>
+                  </uix:NTypeInto>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Continue(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_4" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b9870684-f2d1-4b5a-8891-de97f07c35ea" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="eportal.incometax.gov.in/iec/foservices" ContentHash="V1L8aHX9IUyteMRqJKgOjw" DesignTimeRectangle="203, 552, 337, 46" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='Continue' parentid='maincontentid' tag='BUTTON' type='' class='large-button-primary width marTop26' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Continue' /&gt;" Guid="4168997b-8faf-4495-862f-3fccdc08bac5" InformativeScreenshot="6f47022a8ef27ce36390c6fd7df2508d.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/-HMNXfP_Skave-Xabiy6dA" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.5998674980346383' title='Income Tax Portal, Government of India Password Page' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                            <uix:Target DesignTimeRectangle="328, 564, 65, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='marR4' parentid='maincontentid' tag='SPAN' type='' aaname='Continue' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Continue' /&gt;" Guid="4c9f5740-777e-4a0e-a05b-4ce20330c461" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="452,123" sap2010:WorkflowViewState.IdRef="Delay_7" />
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'SPAN'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_10" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b9870684-f2d1-4b5a-8891-de97f07c35ea" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="eportal.incometax.gov.in/iec/foservices" ContentHash="ms5wYqs6102zdXRGRPFBjw" DesignTimeRectangle="266, 227, 51, 48" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='mat-mdc-button-touch-target' parentid='e-File' tag='SPAN' /&gt;" Guid="7484db0d-573a-47fd-8c81-c0f7894ba8c2" InformativeScreenshot="d4f391351291e03af41630f6988d8595.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/72zcRreReUiswr7PEiKaqw" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.016258219194168255' title='Income Tax Portal, Government of India File Income Tax Return' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Income Tax Returns'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_11" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b9870684-f2d1-4b5a-8891-de97f07c35ea" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="eportal.incometax.gov.in/iec/foservices" ContentHash="Z1FiZ7cUdUydhdXePhSDnQ" DesignTimeRectangle="266, 277, 312, 51" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aria-role='menuitem' tag='BUTTON' /&gt;" Guid="74139976-b11f-40d4-84b4-65cc24738384" InformativeScreenshot="1dbf234b6f9f939e3dc9fa6110291a83.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/ygR9b_bsgUm5cLZ-1jpIJQ" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.016258219194168255' title='Income Tax Portal, Government of India File Income Tax Return' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'View Form 26AS, Income …'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_12" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="b9870684-f2d1-4b5a-8891-de97f07c35ea" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="eportal.incometax.gov.in/iec/foservices" ContentHash="N0mnzslJ00iez043HC4kJg" DesignTimeRectangle="578, 425, 312, 51" ElementType="ListItem" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl aaname='View ATS (TDS/TCS) from TY 2026-27' aria-role='menuitem' parentid='mat-menu-panel-29' tag='BUTTON' /&gt;" Guid="0994d9b0-630d-4b83-a3a9-66e30ab50708" InformativeScreenshot="de492006c51e316b5137f9268e873e8c.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/yBFsQt0kZUO1VQNilRgNlQ" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.38051007004795223' title='Income Tax Portal, Government of India File Income Tax Return' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="452,123" sap2010:WorkflowViewState.IdRef="Delay_11" />
+                  <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome TDS Reconciliation Analysis and Correc" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="452,1716" sap2010:WorkflowViewState.IdRef="NApplicationCard_4" InteractionMode="DebuggerApi" ScopeGuid="bc27b25e-a894-4d00-a933-1fc09e854ad8" Version="V2">
+                    <uix:NApplicationCard.Body>
+                      <ActivityAction x:TypeArguments="x:Object">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,1521" sap2010:WorkflowViewState.IdRef="Sequence_6">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245" sap2010:WorkflowViewState.IdRef="NClick_18" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="bc27b25e-a894-4d00-a933-1fc09e854ad8" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="traces.tdscpc.gov.in/auth/authBridge/dashboard" CVScreenId="21a20aeb-cbe9-4685-840a-add1c362f762" ContentHash="mdmIpr2q3EmJgaGV9DgRJw" CvElementArea="334, 352, 263, 260" CvType="Button" DesignTimeRectangle="335, 352, 261, 260" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="6c7a952a-a78d-448d-b7de-5f47474b2f0c" InformativeScreenshot="99bfd07715a1417bad30618a14475ee0.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/dqtEJVUFiUq8XVLqGgt60Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TDS Reconciliation Analysis and Correction Enabling System' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="21a20aeb-cbe9-4685-840a-add1c362f762" CvTextArea="54, 272, 703, 19" CvTextArgument="Click &quot;Compliance under Income-tax Act, 1961&quot; for compliances related to Financial years up to F.Y 2025-26" CvType="Text" DesignTimeRectangle="54, 271, 703, 20" ElementType="Text" Guid="22fea1e6-2779-42b2-af6c-5433880e85c3" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NClick.Target>
+                          </uix:NClick>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Tax Year *'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245" sap2010:WorkflowViewState.IdRef="NClick_20" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="bc27b25e-a894-4d00-a933-1fc09e854ad8" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="traces.tdscpc.gov.in/auth/form26As/form26AsAtsScreen" CVScreenId="87ac156a-45a7-4ca6-b0a6-94366b6c7e2c" ContentHash="vvCJTFbvgka9TRPDKN_TfA" CvElementArea="327, 386, 419, 40" CvType="InputBox" DesignTimeRectangle="326, 386, 420, 40" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="282db4ee-939e-4843-97a8-aafab393c37a" InformativeScreenshot="f275e1d0e33c12debe9caa25b4be232b.jpg" IsResponsive="True" Reference="KzB0r_nyAkqxiFHL-3QVnw/XoaYO2ZnqEuN6P2XAn_U3w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TDS Reconciliation Analysis and Correction Enabling System' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="87ac156a-45a7-4ca6-b0a6-94366b6c7e2c" CvTextArea="325, 362, 65, 14" CvTextArgument="Tax Year *" CvType="Text" DesignTimeRectangle="325, 362, 65, 14" ElementType="Text" Guid="56ebf383-0d93-429e-94f6-7d8ebde72704" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NClick.Target>
+                          </uix:NClick>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click '2026-27'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245" sap2010:WorkflowViewState.IdRef="NClick_21" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="bc27b25e-a894-4d00-a933-1fc09e854ad8" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="traces.tdscpc.gov.in/auth/form26As/form26AsAtsScreen" CVScreenId="6cf370ce-ecec-45d6-b333-3b70f636d468" ContentHash="1VJ67sfn6E2xAsr9nxXZTw" CvElementArea="324, 430, 423, 50" CvType="InputBox" DesignTimeRectangle="324, 430, 423, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="239d4edc-ddb8-48db-998e-7ade63696997" InformativeScreenshot="e6c05d68b05e69320d9233626396cfd2.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/-R6Hp8o4r0qqJGXCI-YTsw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TDS Reconciliation Analysis and Correction Enabling System' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+                                <uix:TargetAnchorable.Anchors>
+                                  <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                    <uix:Target CVScreenId="6cf370ce-ecec-45d6-b333-3b70f636d468" CvTextArea="341, 447, 54, 14" CvTextArgument="2026-27" CvType="Text" DesignTimeRectangle="341, 447, 54, 15" ElementType="Text" Guid="1da99d4e-9bed-46fb-834b-206d69be33fa" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                  </scg:List>
+                                </uix:TargetAnchorable.Anchors>
+                              </uix:TargetAnchorable>
+                            </uix:NClick.Target>
+                          </uix:NClick>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245" sap2010:WorkflowViewState.IdRef="NClick_22" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="bc27b25e-a894-4d00-a933-1fc09e854ad8" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="traces.tdscpc.gov.in/auth/form26As/form26AsAtsScreen" CVScreenId="a69c486b-204e-4f7e-87b2-726f12d6d2d2" ContentHash="w6Hx__URnUafD8HoljyPiQ" CvElementArea="540, 627, 195, 39" CvTextArea="600, 638, 58, 15" CvTextArgument="Proceed" CvType="Button" DesignTimeRectangle="540, 628, 195, 39" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="492b7c9e-a03e-4f43-b332-5a8415547907" InformativeScreenshot="2a5f713bef8b9c9ceb49917f85969fd2.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/0KMVGzuqQ0iqTD9HAbYRaA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TDS Reconciliation Analysis and Correction Enabling System' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive" />
+                            </uix:NClick.Target>
+                          </uix:NClick>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245" sap2010:WorkflowViewState.IdRef="NClick_23" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="bc27b25e-a894-4d00-a933-1fc09e854ad8" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="traces.tdscpc.gov.in/auth/form26As/form-page-comp-screen" CVScreenId="067fec7e-c67c-47de-be09-97868c4a1c58" ContentHash="RwIiVv2f1k2UPGI_IwNg1A" CvElementArea="1274, 267, 127, 38" CvTextArea="1316, 277, 69, 14" CvTextArgument="Download" CvType="Button" DesignTimeRectangle="1274, 267, 127, 38" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="dd9dadaa-434e-47b7-bc14-e61409f75770" InformativeScreenshot="ca7f246cb9c3a0dfc65b25eecd920959.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/NHRMi7HeXE2jT2tUfgLjdg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TDS Reconciliation Analysis and Correction Enabling System' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive" />
+                            </uix:NClick.Target>
+                          </uix:NClick>
+                          <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Button(2)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,236" sap2010:WorkflowViewState.IdRef="NClick_24" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="bc27b25e-a894-4d00-a933-1fc09e854ad8" Version="V5">
+                            <uix:NClick.Target>
+                              <uix:TargetAnchorable BrowserURL="traces.tdscpc.gov.in/auth/form26As/form-page-comp-screen" CVScreenId="39104f2d-924b-4f45-a8b4-cc3214a36722" ContentHash="HHd8ERyIGUm4ad7gqPjgug" CvElementArea="974, 522, 104, 39" CvTextArea="990, 534, 70, 15" CvTextArgument="Download" CvType="Button" DesignTimeRectangle="974, 522, 103, 39" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="11ddd000-2708-480e-b95e-e9ec5346f8f5" InformativeScreenshot="5cd0837f299655a882559275209ec9e2.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/-7HF8pD-BUiLNtn1IUYPQA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TDS Reconciliation Analysis and Correction Enabling System' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive" />
+                            </uix:NClick.Target>
+                          </uix:NClick>
+                        </Sequence>
+                      </ActivityAction>
+                    </uix:NApplicationCard.Body>
+                    <uix:NApplicationCard.OCREngine>
+                      <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                        <ActivityFunc.Argument>
+                          <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                        </ActivityFunc.Argument>
+                      </ActivityFunc>
+                    </uix:NApplicationCard.OCREngine>
+                    <uix:NApplicationCard.TargetApp>
+                      <uix:TargetApp Area="-8, -8, 1456, 868" BrowserType="Chrome" ContentHash="XmWq51l-NEGCgDIN5uhM1A" IconBase64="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" InformativeScreenshot="2910ee139a6e586ecdc6fac85ea0ddd1.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/mPiqP17bOEaTG9o4XapR3Q" Selector="&lt;html app='chrome.exe' title='TDS Reconciliation Analysis and Correction Enabling System' /&gt;" Url="https://traces.tdscpc.gov.in/auth/authBridge/dashboard" Version="V3">
+                        <uix:TargetApp.SapInfo>
+                          <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+                        </uix:TargetApp.SapInfo>
+                      </uix:TargetApp>
+                    </uix:NApplicationCard.TargetApp>
+                  </uix:NApplicationCard>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.OCREngine>
+              <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                <ActivityFunc.Argument>
+                  <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                </ActivityFunc.Argument>
+              </ActivityFunc>
+            </uix:NApplicationCard.OCREngine>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="-8, -8, 1456, 868" BrowserType="Chrome" ContentHash="UCp9qF4jCU6FIbaHHOZOIw" IconBase64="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" InformativeScreenshot="ed1a89c4101d78d0423103fee580bc5a.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/Mk28BEFiBU60alGoLdOHHA" Selector="&lt;html app='chrome.exe' title='Home | Income Tax Department' /&gt;" Url="https://www.incometax.gov.in/iec/foportal/" Version="V3">
+                <uix:TargetApp.SapInfo>
+                  <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+                </uix:TargetApp.SapInfo>
+              </uix:TargetApp>
+            </uix:NApplicationCard.TargetApp>
+          </uix:NApplicationCard>
+        </Sequence>
+      </FlowStep>
+      <FlowStep>
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <av:Point x:Key="ShapeLocation">405,175</av:Point>
+            <av:Size x:Key="ShapeSize">110,70</av:Size>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <Sequence DisplayName="Google Form" sap:VirtualizedContainerService.HintSize="110,70" sap2010:WorkflowViewState.IdRef="Sequence_7">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              <x:Boolean x:Key="IsPinned">False</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Client Data" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="616,3748" sap2010:WorkflowViewState.IdRef="NApplicationCard_5" InteractionMode="DebuggerApi" ScopeGuid="38ef1e7a-ae96-4d03-80de-a6c29ac19cff" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="522,3553" sap2010:WorkflowViewState.IdRef="Sequence_8">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <ueab:ExcelApplicationCard DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="488,3493" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" WorkbookPath="C:\Users\Students\Downloads\keshav_excel.xlsx">
+                    <ueab:ExcelApplicationCard.Body>
+                      <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,3273" sap2010:WorkflowViewState.IdRef="Sequence_9">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ueab:ExcelForEachRowX DisplayName="For Each Excel Row" EmptyRowBehavior="Stop" HasHeaders="True" sap:VirtualizedContainerService.HintSize="452,3213" sap2010:WorkflowViewState.IdRef="ExcelForEachRowX_1" Range="[Excel.Sheet(&quot;Sheet2&quot;)]" SaveAfterEachRow="False">
+                            <ueab:ExcelForEachRowX.Body>
+                              <ActivityAction x:TypeArguments="ue:CurrentRowQuickHandle, x:Int32">
+                                <ActivityAction.Argument1>
+                                  <DelegateInArgument x:TypeArguments="ue:CurrentRowQuickHandle" Name="CurrentRow" />
+                                </ActivityAction.Argument1>
+                                <ActivityAction.Argument2>
+                                  <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                                </ActivityAction.Argument2>
+                                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,3040" sap2010:WorkflowViewState.IdRef="Sequence_10">
+                                  <Sequence.Variables>
+                                    <Variable x:TypeArguments="x:Int32" Default="0" Name="CurrentIndex" />
+                                  </Sequence.Variables>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into '3.'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,297" sap2010:WorkflowViewState.IdRef="NTypeInto_3" InteractionMode="SameAsCard" ScopeIdentifier="38ef1e7a-ae96-4d03-80de-a6c29ac19cff" Text="[CurrentRow.ByField(&quot;Client Name&quot;)]" Version="V5">
+                                    <uix:NTypeInto.Target>
+                                      <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/viewform" ContentHash="e-op0fhOYk-TEvlpia6Hzg" DesignTimeRectangle="426, 353, 295, 24" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' type='text' /&gt;" Guid="aadccb4c-e91a-46bb-83bd-41a040e3e79e" InformativeScreenshot="5bfec075a94df439e82522b919e44c99.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/vRxfIFKcuEmC8HNBuDaArA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Client Data' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NTypeInto.Target>
+                                    <uix:NTypeInto.VerifyOptions>
+                                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                          <InArgument x:TypeArguments="x:Double" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                      </uix:VerifyExecutionTypeIntoOptions>
+                                    </uix:NTypeInto.VerifyOptions>
+                                  </uix:NTypeInto>
+                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,297" sap2010:WorkflowViewState.IdRef="NTypeInto_4" InteractionMode="SameAsCard" ScopeIdentifier="38ef1e7a-ae96-4d03-80de-a6c29ac19cff" Text="[CurrentRow.ByField(&quot;Client PAN&quot;)]" Version="V5">
+                                    <uix:NTypeInto.Target>
+                                      <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/viewform" ContentHash="WPCYDlg4AEmp4vZBx7ndMg" DesignTimeRectangle="426, 503, 295, 24" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='2' tag='INPUT' type='text' /&gt;" Guid="1a287349-88fe-4cfc-bd78-5a7741c37473" InformativeScreenshot="b56a87253d4f7c9411689aea30e4098d.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/9mG3Krgkak-iLrddF1fZQQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Client Data' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NTypeInto.Target>
+                                    <uix:NTypeInto.VerifyOptions>
+                                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                          <InArgument x:TypeArguments="x:Double" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                      </uix:VerifyExecutionTypeIntoOptions>
+                                    </uix:NTypeInto.VerifyOptions>
+                                  </uix:NTypeInto>
+                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT(1)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,297" sap2010:WorkflowViewState.IdRef="NTypeInto_5" InteractionMode="SameAsCard" ScopeIdentifier="38ef1e7a-ae96-4d03-80de-a6c29ac19cff" Text="[CurrentRow.ByField(&quot;City&quot;)]" Version="V5">
+                                    <uix:NTypeInto.Target>
+                                      <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/viewform" ContentHash="ePwG5E1yO06uhEBkQhvrXw" DesignTimeRectangle="426, 653, 295, 24" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='3' tag='INPUT' type='text' /&gt;" Guid="8ef491e3-b2c8-4b4f-a70b-7e11413f6468" InformativeScreenshot="bfaf82a931607f2e76c24a4f6e1314b8.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/wCgy2LP100-2S0FWJ-nz3A" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Client Data' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NTypeInto.Target>
+                                    <uix:NTypeInto.VerifyOptions>
+                                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                          <InArgument x:TypeArguments="x:Double" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                      </uix:VerifyExecutionTypeIntoOptions>
+                                    </uix:NTypeInto.VerifyOptions>
+                                  </uix:NTypeInto>
+                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Your answer'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,297" sap2010:WorkflowViewState.IdRef="NTypeInto_6" InteractionMode="SameAsCard" ScopeIdentifier="38ef1e7a-ae96-4d03-80de-a6c29ac19cff" Text="[CurrentRow.ByField(&quot;State&quot;)]" Version="V5">
+                                    <uix:NTypeInto.Target>
+                                      <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/viewform" ContentHash="IfiyNOWQAUWkwJ_LvMs2uA" DesignTimeRectangle="426, 601, 295, 24" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='4' tag='INPUT' type='text' /&gt;" Guid="4b61173a-6f4c-4c60-823e-accc78189e0b" InformativeScreenshot="9cf838f43cb7f3f08680e8d7e327fe35.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/jmmM74PYHEuT4GF5dUiXYA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Client Data' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NTypeInto.Target>
+                                    <uix:NTypeInto.VerifyOptions>
+                                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                          <InArgument x:TypeArguments="x:Double" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                      </uix:VerifyExecutionTypeIntoOptions>
+                                    </uix:NTypeInto.VerifyOptions>
+                                  </uix:NTypeInto>
+                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT(2)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,297" sap2010:WorkflowViewState.IdRef="NTypeInto_7" InteractionMode="SameAsCard" ScopeIdentifier="38ef1e7a-ae96-4d03-80de-a6c29ac19cff" Text="[CurrentRow.ByField(&quot;Business Name&quot;)]" Version="V5">
+                                    <uix:NTypeInto.Target>
+                                      <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/viewform" ContentHash="x269O3EQRkKbLbdIHQ7gpw" DesignTimeRectangle="426, 235, 295, 24" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='5' tag='INPUT' type='text' /&gt;" Guid="d8c190c6-b557-4306-b944-0df5285b3068" InformativeScreenshot="a0a08e6e8489f61f27eb55452217b45d.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/Vg58Jm0tZ0O_fUegQ6gGBQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Client Data' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NTypeInto.Target>
+                                    <uix:NTypeInto.VerifyOptions>
+                                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                          <InArgument x:TypeArguments="x:Double" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                      </uix:VerifyExecutionTypeIntoOptions>
+                                    </uix:NTypeInto.VerifyOptions>
+                                  </uix:NTypeInto>
+                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT(3)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,297" sap2010:WorkflowViewState.IdRef="NTypeInto_8" InteractionMode="SameAsCard" ScopeIdentifier="38ef1e7a-ae96-4d03-80de-a6c29ac19cff" Text="[CurrentRow.ByField(&quot;Aadhar Number&quot;)]" Version="V5">
+                                    <uix:NTypeInto.Target>
+                                      <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/viewform" ContentHash="ztX2W7vdBkmfiNhvxBcuNA" DesignTimeRectangle="426, 385, 295, 24" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='6' tag='INPUT' type='text' /&gt;" Guid="8f3d28af-18c0-4e19-967e-ddc4db1b39a4" InformativeScreenshot="74d4e76f57bed27f0c2c832b43ef4dc5.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/s0hIHq7AqUqDBFylrQc-1g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Client Data' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NTypeInto.Target>
+                                    <uix:NTypeInto.VerifyOptions>
+                                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                          <InArgument x:TypeArguments="x:Double" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                      </uix:VerifyExecutionTypeIntoOptions>
+                                    </uix:NTypeInto.VerifyOptions>
+                                  </uix:NTypeInto>
+                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT(5)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,297" sap2010:WorkflowViewState.IdRef="NTypeInto_10" InteractionMode="SameAsCard" ScopeIdentifier="38ef1e7a-ae96-4d03-80de-a6c29ac19cff" Text="[CurrentRow.ByField(&quot;Phone&quot;)]" Version="V5">
+                                    <uix:NTypeInto.Target>
+                                      <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/viewform" ContentHash="TwUD5PgmaUuu0YciWZhENQ" DesignTimeRectangle="426, 435, 295, 24" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='7' tag='INPUT' type='text' /&gt;" Guid="56805980-3bbe-4ef2-96b0-71f6b983b9a4" InformativeScreenshot="0a359cefc3358aac252fd61fd8958324.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/7-kKIcI600a9cRUdh2JA0w" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Client Data' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NTypeInto.Target>
+                                    <uix:NTypeInto.VerifyOptions>
+                                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                          <InArgument x:TypeArguments="x:Double" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                      </uix:VerifyExecutionTypeIntoOptions>
+                                    </uix:NTypeInto.VerifyOptions>
+                                  </uix:NTypeInto>
+                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'INPUT(6)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,297" sap2010:WorkflowViewState.IdRef="NTypeInto_11" InteractionMode="SameAsCard" ScopeIdentifier="38ef1e7a-ae96-4d03-80de-a6c29ac19cff" Text="[CurrentRow.ByField(&quot;Email id&quot;)]" Version="V5">
+                                    <uix:NTypeInto.Target>
+                                      <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/viewform" ContentHash="LSx5mLa3v0Wa4l_nJgEUcg" DesignTimeRectangle="426, 585, 295, 24" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl idx='8' tag='INPUT' type='text' /&gt;" Guid="e1d21df5-0819-436e-b6a7-7adbebfca3c4" InformativeScreenshot="d0afc99ddf4444cbea67b769e8335a47.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/plZa7MFPVUeXVs03PrrGYQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Client Data' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NTypeInto.Target>
+                                    <uix:NTypeInto.VerifyOptions>
+                                      <uix:VerifyExecutionTypeIntoOptions Mode="Appears">
+                                        <uix:VerifyExecutionTypeIntoOptions.Retry>
+                                          <InArgument x:TypeArguments="x:Boolean" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Retry>
+                                        <uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                          <InArgument x:TypeArguments="x:Double" />
+                                        </uix:VerifyExecutionTypeIntoOptions.Timeout>
+                                      </uix:VerifyExecutionTypeIntoOptions>
+                                    </uix:NTypeInto.VerifyOptions>
+                                  </uix:NTypeInto>
+                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,245" sap2010:WorkflowViewState.IdRef="NClick_16" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="38ef1e7a-ae96-4d03-80de-a6c29ac19cff" Version="V5">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="docs.google.com/forms/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/viewform" ContentHash="EW0belCbmEayeFexAX7OSA" DesignTimeRectangle="426, 655, 47, 36" ElementType="Text" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='Submit' tag='SPAN' type='' class='NPEfkd RveJvd snByac' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Submit' /&gt;" Guid="42964668-0b19-4aab-92e5-631412ea7b09" InformativeScreenshot="67effbdf7c3389d2ffb1bb2395fa3b4a.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/kvFfh_Nt1UOz_8cxtX8naA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Client Data' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                                        <uix:TargetAnchorable.Anchors>
+                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                            <uix:Target DesignTimeRectangle="401, 654, 97, 38" ElementType="Button" FuzzySelectorArgument="&lt;webctrl aria-label='Submit' aria-role='button' tag='DIV' type='' class='uArJ5e UQuaGc Y5sE8d VkkpIf QvWxOd' aaname='' matching:aria-label='fuzzy' fuzzylevel:aria-label='0.0' matching:aria-role='fuzzy' fuzzylevel:aria-role='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Submit' /&gt;" Guid="02d11da2-6f15-43fa-a9d1-074b5e83cd6c" SearchSteps="FuzzySelector" />
+                                          </scg:List>
+                                        </uix:TargetAnchorable.Anchors>
+                                      </uix:TargetAnchorable>
+                                    </uix:NClick.Target>
+                                  </uix:NClick>
+                                  <Delay Duration="00:00:05" sap:VirtualizedContainerService.HintSize="416,123" sap2010:WorkflowViewState.IdRef="Delay_12" />
+                                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Submit another response'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,236" sap2010:WorkflowViewState.IdRef="NClick_17" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="38ef1e7a-ae96-4d03-80de-a6c29ac19cff" Version="V5">
+                                    <uix:NClick.Target>
+                                      <uix:TargetAnchorable BrowserURL="docs.google.com/forms/u/0/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/formResponse" ContentHash="DWMjgML5AUiG_ljCZZd4dQ" DesignTimeRectangle="433, 246, 156, 17" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='A' /&gt;" Guid="23b9bfdc-7991-41bb-a8c7-8236ebb72e18" InformativeScreenshot="526a1c45c5a192833d79e2eaa7665832.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/IFVdDDqZ20ioZ0-B9Ha8dQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Client Data' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                                    </uix:NClick.Target>
+                                  </uix:NClick>
+                                </Sequence>
+                              </ActivityAction>
+                            </ueab:ExcelForEachRowX.Body>
+                          </ueab:ExcelForEachRowX>
+                        </Sequence>
+                      </ActivityAction>
+                    </ueab:ExcelApplicationCard.Body>
+                  </ueab:ExcelApplicationCard>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.OCREngine>
+              <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                <ActivityFunc.Argument>
+                  <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                </ActivityFunc.Argument>
+              </ActivityFunc>
+            </uix:NApplicationCard.OCREngine>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="-8, -8, 1456, 868" BrowserType="Chrome" ContentHash="Jg3UyQrNdUWdITYhXNcucQ" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAGrSURBVDhPrVNNSwJRFG3Tv6gf4T9o46ZvaCitnIrRqYWB87SigpKg1kX2sQgSgxatgsCsTbZoVwspaOPOhaF9UNo4WL4T92WvJq1FdOBw33n3nsNlmNfQ8J/QdTQyBkcogJZ6pB7NfPcJhAx0BBnPBxnHb2QGzzGGdpt5chxNzODW9+Ff+MQYmmUAY5UwNWIxDsLxMcRgdJvj6AiSh3GO+bnqJqwSlgFBxhN0SUOEVOo94OIcSKft3FiXWyQ+AwJQ6HIixLEW4ZidqVm5lgEoMoBgMJ5kixzGChBYBYxIbaWesUTr81ObmdDrzCRHZ0z4l1/hj1RquVoRPZrpc2ZObOaB9qzS35aFpzOLhak7aD03IC3Z+uVc1eSRAWr3bdTTlcfudlF8xLOkBdLxfRPXl2VcX72IepUqY3r8Hp7uWwx25TdlwLDyEB5WHrC19iwCEgcWSO9smdjfK9k4azyKHnlkwIjLbNZcBUtzF6G5ChDVXa11tNddKHgHzCYZQPANWZ26WsrpqgXdU4KoarXadCnnUy37r/wBeihjWtkx5n1pqUut/PNj+iveAIHa8i0wX4AXAAAAAElFTkSuQmCC" InformativeScreenshot="63c0e0104baa8a7d54940e8d70d2b5ee.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/cCmxEskm0UegpnbEFPh_7w" Selector="&lt;html app='chrome.exe' title='Client Data' /&gt;" Url="https://docs.google.com/forms/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/viewform" Version="V3">
+                <uix:TargetApp.SapInfo>
+                  <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+                </uix:TargetApp.SapInfo>
+              </uix:TargetApp>
+            </uix:NApplicationCard.TargetApp>
+          </uix:NApplicationCard>
+        </Sequence>
+      </FlowStep>
+      <FlowStep sap2010:WorkflowViewState.IdRef="FlowStep_1">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <av:Point x:Key="ShapeLocation">75,55</av:Point>
+            <av:Size x:Key="ShapeSize">110,70</av:Size>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <Sequence DisplayName="Tally" sap:VirtualizedContainerService.HintSize="650,3898" sap2010:WorkflowViewState.IdRef="Sequence_12">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="TallyPrime" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="616,3838" sap2010:WorkflowViewState.IdRef="NApplicationCard_6" ScopeGuid="c03c6a5f-bf42-403b-9cb0-aa775ad41fca" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="522,3591" sap2010:WorkflowViewState.IdRef="Sequence_13">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="488,257" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_1" InteractionMode="HardwareEvents" ScopeIdentifier="c03c6a5f-bf42-403b-9cb0-aa775ad41fca" Shortcuts="[d(hk)]t[u(hk)][d(hk)][k(Esc)][u(hk)]" Version="V5" />
+                  <Delay Duration="00:00:02" sap:VirtualizedContainerService.HintSize="488,123" sap2010:WorkflowViewState.IdRef="Delay_13" />
+                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Select Company'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="488,246" sap2010:WorkflowViewState.IdRef="NTypeInto_12" InteractionMode="SameAsCard" ScopeIdentifier="c03c6a5f-bf42-403b-9cb0-aa775ad41fca" Text="MSME Problem" Version="V5">
+                    <uix:NTypeInto.Target>
+                      <uix:TargetAnchorable CVScreenId="99d42ff6-50c9-4b36-8457-fae920be1f01" ContentHash="-ZleSGHuIE2kQySpEExAMQ" CvElementArea="439, 115, 408, 21" CvType="InputBox" DesignTimeRectangle="439, 115, 408, 21" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="1e17ee8b-03d0-4f06-9130-eda98e7991f2" InformativeScreenshot="c932e11fb1134ddde09e0dde9bc6fabe.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/FCpkPV8B2EWywlPUcTlYoQ" ScopeSelectorArgument="&lt;wnd app='tally.exe' cls='Ganeshji' title='TallyPrime' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                            <uix:Target CVScreenId="99d42ff6-50c9-4b36-8457-fae920be1f01" CvTextArea="588, 91, 106, 18" CvTextArgument="Select Company" CvType="Text" DesignTimeRectangle="588, 91, 106, 18" ElementType="Text" Guid="4955b8b5-ef89-454f-aec0-925bd3c47c44" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NTypeInto.Target>
+                  </uix:NTypeInto>
+                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="488,278" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_2" InteractionMode="HardwareEvents" ScopeIdentifier="c03c6a5f-bf42-403b-9cb0-aa775ad41fca" Shortcuts="[d(hk)][k(Enter)][u(hk)][d(hk)][k(Esc)][u(hk)][d(hk)]c[u(hk)][d(hk)][k(Down)][u(hk)][d(hk)][k(Enter)][u(hk)]" Version="V5" />
+                  <ueab:ExcelApplicationCard DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="488,2627" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_2" ResizeWindow="None" WorkbookPath="C:\Users\Students\Downloads\Kaanchi Gupta\Tally Ui Path.xlsx">
+                    <ueab:ExcelApplicationCard.Body>
+                      <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
+                        <ActivityAction.Argument>
+                          <DelegateInArgument x:TypeArguments="ue:IWorkbookQuickHandle" Name="Excel" />
+                        </ActivityAction.Argument>
+                        <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,2407" sap2010:WorkflowViewState.IdRef="Sequence_14">
+                          <sap:WorkflowViewStateService.ViewState>
+                            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                            </scg:Dictionary>
+                          </sap:WorkflowViewStateService.ViewState>
+                          <ueab:ExcelForEachRowX DisplayName="For Each Excel Row" EmptyRowBehavior="Stop" HasHeaders="True" sap:VirtualizedContainerService.HintSize="452,2347" sap2010:WorkflowViewState.IdRef="ExcelForEachRowX_2" Range="[Excel.Sheet(&quot;Sheet1&quot;)]" SaveAfterEachRow="False">
+                            <ueab:ExcelForEachRowX.Body>
+                              <ActivityAction x:TypeArguments="ue:CurrentRowQuickHandle, x:Int32">
+                                <ActivityAction.Argument1>
+                                  <DelegateInArgument x:TypeArguments="ue:CurrentRowQuickHandle" Name="CurrentRow" />
+                                </ActivityAction.Argument1>
+                                <ActivityAction.Argument2>
+                                  <DelegateInArgument x:TypeArguments="x:Int32" Name="CurrentIndex" />
+                                </ActivityAction.Argument2>
+                                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="450,2174" sap2010:WorkflowViewState.IdRef="Sequence_15">
+                                  <Sequence.Variables>
+                                    <Variable x:TypeArguments="x:Int32" Default="0" Name="CurrentIndex" />
+                                  </Sequence.Variables>
+                                  <sap:WorkflowViewStateService.ViewState>
+                                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                                    </scg:Dictionary>
+                                  </sap:WorkflowViewStateService.ViewState>
+                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Name'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,297" sap2010:WorkflowViewState.IdRef="NTypeInto_13" InteractionMode="SameAsCard" ScopeIdentifier="c03c6a5f-bf42-403b-9cb0-aa775ad41fca" Text="[CurrentRow.ByField(&quot;Name&quot;)]" Version="V5">
+                                    <uix:NTypeInto.Target>
+                                      <uix:TargetAnchorable CVScreenId="031da863-2597-4385-ba99-46b7deee3d3c" ContentHash="XuA8jiuBIkiaYsU-6vpSQw" CvElementArea="89, 85, 250, 20" CvType="InputBox" DesignTimeRectangle="89, 85, 250, 21" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="815387d7-2b38-47b8-b941-291aa7218fe3" InformativeScreenshot="6906367779b46547abcdce28ce570eb6.jpg" IsResponsive="True" Reference="KzB0r_nyAkqxiFHL-3QVnw/o4_-XuyDAkOg4dfwjxxnKA" ScopeSelectorArgument="&lt;wnd app='tally.exe' cls='Ganeshji' title='TallyPrime' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+                                        <uix:TargetAnchorable.Anchors>
+                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                            <uix:Target CVScreenId="031da863-2597-4385-ba99-46b7deee3d3c" CvTextArea="7, 89, 36, 13" CvTextArgument="Name" CvType="Text" DesignTimeRectangle="7, 89, 36, 13" ElementType="Text" Guid="1be50e59-65db-4917-b4e6-6b4b1f2bc560" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                          </scg:List>
+                                        </uix:TargetAnchorable.Anchors>
+                                      </uix:TargetAnchorable>
+                                    </uix:NTypeInto.Target>
+                                  </uix:NTypeInto>
+                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,308" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_4" InteractionMode="HardwareEvents" ScopeIdentifier="c03c6a5f-bf42-403b-9cb0-aa775ad41fca" Shortcuts="[d(hk)][k(Enter)][u(hk)][d(hk)][k(Enter)][u(hk)][d(hk)][k(Esc)][u(hk)]" Version="V5" />
+                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into 'Label'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,297" sap2010:WorkflowViewState.IdRef="NTypeInto_14" InteractionMode="SameAsCard" ScopeIdentifier="c03c6a5f-bf42-403b-9cb0-aa775ad41fca" Text="[CurrentRow.ByField(&quot;Group&quot;)]" Version="V5">
+                                    <uix:NTypeInto.Target>
+                                      <uix:TargetAnchorable CVScreenId="cce42ef0-aa16-4c52-b283-608413b0d695" ContentHash="je4ZlNozw0a9NEJ21S37wQ" CvElementArea="269, 213, 191, 21" CvType="InputBox" DesignTimeRectangle="269, 213, 191, 21" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="0d4352c7-e7ae-4ae5-9a54-c4920acdcbef" InformativeScreenshot="1ca82fd0bfab912dd8bb850f62c99c05.jpg" IsResponsive="True" Reference="KzB0r_nyAkqxiFHL-3QVnw/jkCtlIvgY0WQpYyRJSdFKw" ScopeSelectorArgument="&lt;wnd app='tally.exe' cls='Ganeshji' title='TallyPrime' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+                                        <uix:TargetAnchorable.Anchors>
+                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="1">
+                                            <uix:Target CVScreenId="cce42ef0-aa16-4c52-b283-608413b0d695" CvTextArea="264, 218, 5, 13" CvTextArgument=":" CvType="Text" DesignTimeRectangle="263, 218, 6, 13" ElementType="Text" Guid="a8689028-10af-426c-a520-841f94a53c05" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                          </scg:List>
+                                        </uix:TargetAnchorable.Anchors>
+                                      </uix:TargetAnchorable>
+                                    </uix:NTypeInto.Target>
+                                  </uix:NTypeInto>
+                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,308" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_5" InteractionMode="HardwareEvents" ScopeIdentifier="c03c6a5f-bf42-403b-9cb0-aa775ad41fca" Shortcuts="[d(hk)][k(Enter)][u(hk)]" Version="V5" />
+                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,308" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_7" InteractionMode="HardwareEvents" ScopeIdentifier="c03c6a5f-bf42-403b-9cb0-aa775ad41fca" Shortcuts="[d(hk)][d(ctrl)][k(End)][u(ctrl)][u(hk)]" Version="V5" />
+                                  <uix:NTypeInto ActivateBefore="True" ClickBeforeMode="Single" DisplayName="Type Into '( on 1-Apr-25)'" EmptyFieldMode="SingleLine" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,297" sap2010:WorkflowViewState.IdRef="NTypeInto_15" InteractionMode="SameAsCard" ScopeIdentifier="c03c6a5f-bf42-403b-9cb0-aa775ad41fca" Text="[CurrentRow.ByField(&quot;Opening Balance&quot;)]" Version="V5">
+                                    <uix:NTypeInto.Target>
+                                      <uix:TargetAnchorable CVScreenId="2a8c1b3e-f7de-464d-a618-5588e620f047" ContentHash="xFvxLkViHkWqY2K_gJKnzA" CvElementArea="587, 796, 73, 20" CvType="InputBox" DesignTimeRectangle="587, 796, 73, 20" ElementType="InputBox" ElementVisibilityArgument="Interactive" Guid="7d45852d-23a9-47ef-8460-c9b18d2bea5e" InformativeScreenshot="16ea5782ede9dc22540399f03c8e08bb.jpg" IsResponsive="True" Reference="KzB0r_nyAkqxiFHL-3QVnw/dRZtF4EM9Ei2fTk3YyPACA" ScopeSelectorArgument="&lt;wnd app='tally.exe' cls='Ganeshji' title='TallyPrime' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+                                        <uix:TargetAnchorable.Anchors>
+                                          <scg:List x:TypeArguments="uix:ITarget" Capacity="4">
+                                            <uix:Target CVScreenId="2a8c1b3e-f7de-464d-a618-5588e620f047" CvTextArea="490, 798, 96, 18" CvTextArgument="( on 1-Apr-25) :" CvType="Text" DesignTimeRectangle="490, 798, 96, 18" ElementType="Text" Guid="adec413f-e043-4ec5-ba64-fda258de20b9" SearchSteps="CV" TargetType="ComputerVisionBased" />
+                                          </scg:List>
+                                        </uix:TargetAnchorable.Anchors>
+                                      </uix:TargetAnchorable>
+                                    </uix:NTypeInto.Target>
+                                  </uix:NTypeInto>
+                                  <uix:NKeyboardShortcuts ActivateBefore="True" ClickBeforeMode="None" DisplayName="Keyboard Shortcuts" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,299" sap2010:WorkflowViewState.IdRef="NKeyboardShortcuts_3" InteractionMode="HardwareEvents" ScopeIdentifier="c03c6a5f-bf42-403b-9cb0-aa775ad41fca" Shortcuts="[d(hk)][d(ctrl)]a[u(ctrl)][u(hk)]" Version="V5" />
+                                </Sequence>
+                              </ActivityAction>
+                            </ueab:ExcelForEachRowX.Body>
+                          </ueab:ExcelForEachRowX>
+                        </Sequence>
+                      </ActivityAction>
+                    </ueab:ExcelApplicationCard.Body>
+                  </ueab:ExcelApplicationCard>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.OCREngine>
+              <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                <ActivityFunc.Argument>
+                  <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                </ActivityFunc.Argument>
+              </ActivityFunc>
+            </uix:NApplicationCard.OCREngine>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="0, 0, 1440, 852" ContentHash="tLdTH9X85EamA9dIxJDsXg" FilePath="C:\Program Files\TallyPrime\tally.exe" IconBase64="iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAQbSURBVFhHvVjtT1NnFOcv2BzCpk7jyxzxZVOHb9EtWZa4GBPjB+M+uDn3ackSv+myD9PEL8aX+EkTjVEo8g4KqDg3FLrRS1+htLy0VMRKsbQFC221FGlp+1vOU27tvZTeWyQ8yS+5t/c8z/md85xznvM0J0/BFeYpOGWegpvOU3BYJERndBbmzDyIBRYLSiIQSfMhiaUKDrnFmUEy4nkyESEC4h8FKKjS4as7BmybA1trDSio1GHZ7TZ8VKxihMRrZEJGAvklHG5aXXCHwnAGp9JiKPgWVt8EHjnG8Id2AFtqDcgtVs1aay5kJPBxCYd6+yvIHbE40Ds+gZ+aLbPWmguSBOqyIMCP0ckwjj6xyPJE1gQmp2N4MOhFeb+H4c7zUfT7Q4gLpACT9w02VeuxVCImsiYwEgpjV10HCzg++rffbcd/Lr9ALhqP4zfVUyyR8MK8COyu6xC498MiFX5usSJMQZAybliGJbNiQQiQN7693wn/1LRAlrYnP826C0KAlPJy5IEjTb14G40JZEtsbskilTUBivBv7hlZ4VlRqsbKUjX21BvxxDkukKPN+F0zICCaDlkTCEdj0I+8xr/DPoY2t58VJHEWUGZQcC54DMgZvqlp/Npqk1S+4AQo9XrGgvhF2ScZfPMmEInFYfOH0D0WZOjyBtk2UFE6wfVjc7VeVgXkkTUByoLvHpiwtlyDzyq0WFehxaoyNZOnoiNV+cTImgCdjDvuticrIQ/xXLmYF4GdLLrlu1mMVMKLTuCTkjasKdckg3RRCdC20TFd1OdiRYx+kyQgbkjehwBZTdlyyeRIzs9IgCYcV1px0eTA+U4HLnQ68KfejvWVWsnAe9fMqpjldF58WaNH++hr7Gs044OiVvYtIwECv0AqZitSYUlRAvS+/HYb1ldosa3WwM6N/Q/NOPioG+eMg+jzTeDHZgu+bzRjb4NRmoAYpIBIkDJ6pzrwdYMRx1qsONv+AgqbmzWoKrcfWk8Aak8AKpefnRuvJiOw+UJocfrAuf3QeALyCFBxoSJDLiWF+xpNOKUZQNlTD1pdCUX/DI3hVp8Lpw12HG+xMqupc6K2bG2Fhj2bvUH88LiXnaC0jV/U6OcmwCul5801etbpXrcMM4XEvHZgFKf1dhz6u5u14p+WqhNzZrYicUdIVEZ6P9psgW4kgM8rtcnLDH0TEODdSwIbqnSszSKXkoXktsvmIRxu6mFWUYa8UzTbgFQQkas9TnbHEAcvEYjw1pIVB/7qwpWel8xK5bCPBQ4FzOoyTTIIs6n3pJDOCjKAMoqPnRlEcvIVnHJjtY51sA8HvdCOBHCt18lcu7o8RWmaxeWA5tE6JzXPsLFKJyavzNlV11HY9HJc2eUNRs8Y7Oy+x3tkvkrTQXSJpb8C2PX8f6EkGODavewuAAAAAElFTkSuQmCC" InformativeScreenshot="49d00fbf51c0dc8076c13fae57042726.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/2Hv9TCUbm0aQPMolYZcF5g" Selector="&lt;wnd app='tally.exe' cls='Ganeshji' title='TallyPrime' /&gt;" Version="V3">
+                <uix:TargetApp.SapInfo>
+                  <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="None" />
+                </uix:TargetApp.SapInfo>
+              </uix:TargetApp>
+            </uix:NApplicationCard.TargetApp>
+          </uix:NApplicationCard>
+        </Sequence>
+      </FlowStep>
+      <FlowStep x:Name="__ReferenceID0" sap2010:WorkflowViewState.IdRef="FlowStep_2">
+        <sap:WorkflowViewStateService.ViewState>
+          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+            <av:Point x:Key="ShapeLocation">525,25</av:Point>
+            <av:Size x:Key="ShapeSize">110,70</av:Size>
+          </scg:Dictionary>
+        </sap:WorkflowViewStateService.ViewState>
+        <Sequence DisplayName="ICAI Feedback" sap:VirtualizedContainerService.HintSize="650,3053" sap2010:WorkflowViewState.IdRef="Sequence_16">
+          <sap:WorkflowViewStateService.ViewState>
+            <scg:Dictionary x:TypeArguments="x:String, x:Object">
+              <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+            </scg:Dictionary>
+          </sap:WorkflowViewStateService.ViewState>
+          <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome ICAI  Login Page" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="616,2993" sap2010:WorkflowViewState.IdRef="NApplicationCard_7" InteractionMode="DebuggerApi" ScopeGuid="c1ae5b23-0b8a-4e37-9649-37bdc0923587" Version="V2">
+            <uix:NApplicationCard.Body>
+              <ActivityAction x:TypeArguments="x:Object">
+                <ActivityAction.Argument>
+                  <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+                </ActivityAction.Argument>
+                <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="486,2798" sap2010:WorkflowViewState.IdRef="Sequence_17">
+                  <Sequence.Variables>
+                    <Variable x:TypeArguments="x:Int32" Default="0" Name="count" />
+                  </Sequence.Variables>
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <Delay Duration="00:00:10" sap:VirtualizedContainerService.HintSize="452,123" sap2010:WorkflowViewState.IdRef="Delay_14" />
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Apply Course Registrati…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_29" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c1ae5b23-0b8a-4e37-9649-37bdc0923587" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="icaionlineregistration.org/dashboard.aspx" ContentHash="jYugJsn_iUiGHytUuXNLDg" DesignTimeRectangle="300, 383, 112, 19" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ContentFormArea' tag='TABLE' /&gt;&lt;webctrl id='HyperLink3' tableRow='1' tag='A' /&gt;" Guid="dae34ce8-f9a3-4ba4-8f6f-6932225985de" InformativeScreenshot="978875546c4df5845916e378158ca03e.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/ga9rVHQOokilHpHVCLCOtQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ICAI' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Advanced (ICITSS) MCS C…'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_30" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c1ae5b23-0b8a-4e37-9649-37bdc0923587" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="icaionlineregistration.org/BatchForFeedBack.aspx" ContentHash="7XxxmzCmVE-iubVefeVFtQ" DesignTimeRectangle="1088, 331, 83, 28" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tableRow='1' tag='TABLE' /&gt;&lt;webctrl tableRow='2' tag='INPUT' /&gt;" Guid="bfdd1ec3-5845-4fa6-84d5-fd88c0682090" InformativeScreenshot="1b1f429ef435d87de11f842783885207.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/5r-sqHhNbEGyJWMPq0lf9g" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ICAI' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'unchecked'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_31" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c1ae5b23-0b8a-4e37-9649-37bdc0923587" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="icaionlineregistration.org/BatchForFeedbackCovid.aspx" ContentHash="0NvgGbLZCU6UNEqc1DK6tg" DesignTimeRectangle="506, 468, 13, 13" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='radio' tag='INPUT' class='' aaname='Excellent' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="a6fea1a8-680d-45f0-bcae-6528c7ec9869" InformativeScreenshot="b2a412e5396ff133005923363ab8c53d.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/pHCulq6nzE2AOsXFYf9SXg" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ICAI' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                            <uix:Target DesignTimeRectangle="522, 468, 57, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='LABEL' class='' aaname='Excellent' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Excellent' /&gt;" Guid="6fd19271-1f09-4641-90d0-c974139987dd" SearchSteps="FuzzySelector" />
+                            <uix:Target DesignTimeRectangle="498, 296, 222, 96" ElementType="TableHeader" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl aaname='Ability to communicate -whether faculty is capable of explaining the concept well' type='' tag='TH' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Ability to communicate -whether faculty is capable of explaining the concept well' /&gt;" Guid="739b8ba4-40ee-4650-ab54-2a36def1ed39" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'unchecked'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_32" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c1ae5b23-0b8a-4e37-9649-37bdc0923587" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="icaionlineregistration.org/BatchForFeedbackCovid.aspx" ContentHash="n7tJlb8mu0uNtxBXQTyZfg" DesignTimeRectangle="728, 468, 13, 13" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='radio' tag='INPUT' class='' aaname='Excellent' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="45b6d08d-1760-4bb3-bd65-1efe454ba017" InformativeScreenshot="59b81b18a03685d6a3cc8044118d0fce.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/DMOWKTmM6ki8VYhzbVNDiw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ICAI' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                            <uix:Target DesignTimeRectangle="744, 468, 57, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='LABEL' class='' aaname='Excellent' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Excellent' /&gt;" Guid="46e60042-e879-4bd1-8e0d-da6e69f81808" SearchSteps="FuzzySelector" />
+                            <uix:Target DesignTimeRectangle="720, 296, 221, 96" ElementType="TableHeader" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl aaname='Whether the faculty has taught the topics as per the session plan/syllabus of the day' type='' tag='TH' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Whether the faculty has taught the topics as per the session plan/syllabus of the day' /&gt;" Guid="3904b9ba-0551-494b-a455-931e6ef5fa41" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'unchecked'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_33" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c1ae5b23-0b8a-4e37-9649-37bdc0923587" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="icaionlineregistration.org/BatchForFeedbackCovid.aspx" ContentHash="P6AQPOt_6UKFFpppZ8_CJg" DesignTimeRectangle="950, 468, 13, 13" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='radio' tag='INPUT' class='' aaname='Excellent' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="11e968db-12c3-4cbe-8ccc-1a7552133759" InformativeScreenshot="f3f5e1c363a2cff9c4fbe82be24a9dcd.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/8XkeSP9UJkWe0qq-5p7j6Q" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ICAI' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                            <uix:Target DesignTimeRectangle="966, 468, 57, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='LABEL' class='' aaname='Excellent' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Excellent' /&gt;" Guid="fe3b1491-3b06-4182-aa8d-b646704c617a" SearchSteps="FuzzySelector" />
+                            <uix:Target DesignTimeRectangle="941, 296, 222, 96" ElementType="TableHeader" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl aaname='Subject knowledge, clarity &amp;amp; confidence-Whether the faculty is linking subject matter to real life &amp;amp; current situations' type='' tag='TH' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Subject knowledge, clarity &amp;amp; confidence-Whether the faculty is linking subject matter to real life &amp;amp; current situations' /&gt;" Guid="731d3e10-8524-4073-82f0-e52f2b039069" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'unchecked'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_34" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c1ae5b23-0b8a-4e37-9649-37bdc0923587" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="icaionlineregistration.org/BatchForFeedbackCovid.aspx" ContentHash="984NZTW3NUOgImzFc2e4CQ" DesignTimeRectangle="1172, 468, 13, 13" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='radio' tag='INPUT' class='' aaname='Excellent' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="04876a75-b227-4244-a00b-3c9acf543efd" InformativeScreenshot="8c2087221bc6eda55ca1e0d1841107ab.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/ZJ1bBZ-710e3csfrKtfBnA" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ICAI' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+                        <uix:TargetAnchorable.Anchors>
+                          <scg:List x:TypeArguments="uix:ITarget" Capacity="2">
+                            <uix:Target DesignTimeRectangle="1188, 468, 57, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='LABEL' class='' aaname='Excellent' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Excellent' /&gt;" Guid="1c7e5971-d893-4ae8-8bea-2b08e92196be" SearchSteps="FuzzySelector" />
+                            <uix:Target DesignTimeRectangle="1163, 296, 222, 96" ElementType="TableHeader" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl aaname='Formal attire of the Faculty (Overall formal appearance of faculty)' type='' tag='TH' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Formal attire of the Faculty (Overall formal appearance of faculty)' /&gt;" Guid="53b39693-ee40-425a-bf5c-4a692cc79883" SearchSteps="FuzzySelector" />
+                          </scg:List>
+                        </uix:TargetAnchorable.Anchors>
+                      </uix:TargetAnchorable>
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'Save'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_35" InteractionMode="SameAsCard" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c1ae5b23-0b8a-4e37-9649-37bdc0923587" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="icaionlineregistration.org/BatchForFeedbackCovid.aspx" ContentHash="2i2o5oad_kSFHitezLoBZw" DesignTimeRectangle="642, 579, 54, 28" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ContentFormArea' tag='TABLE' /&gt;&lt;webctrl tableRow='1' tag='INPUT' type='submit' /&gt;" Guid="990d3c81-4387-47a6-9010-489c53a7f6f9" InformativeScreenshot="90fe14bf1817f63eefea615253e7756e.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/RAJ68Q9_BkCRcSOq1EQ4zw" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ICAI' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'OK'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_36" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c1ae5b23-0b8a-4e37-9649-37bdc0923587" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="icaionlineregistration.org/BatchForFeedbackCovid.aspx" ContentHash="8-vD8w1u-E6IMGRZP1KPVw" DesignTimeRectangle="782, 199, 71, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='www.icaionlineregistration.org says' role='dialog' /&gt;&lt;ctrl name='OK' role='push button' /&gt;" Guid="433fae9b-c679-4439-93e4-fae634e13f8f" InformativeScreenshot="c0b676104bce87c06860384591112ff8.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/wSQBv5bbtUKeSqda8_1T_w" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='ICAI - Google Chrome' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <uix:NClick ActivateBefore="True" ClickType="Single" DisplayName="Click 'OK(1)'" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="452,194" sap2010:WorkflowViewState.IdRef="NClick_37" InteractionMode="HardwareEvents" KeyModifiers="None" MouseButton="Left" ScopeIdentifier="c1ae5b23-0b8a-4e37-9649-37bdc0923587" Version="V5">
+                    <uix:NClick.Target>
+                      <uix:TargetAnchorable BrowserURL="icaionlineregistration.org/BatchForFeedbackCovid.aspx" ContentHash="QBzWERktPU-p4pXqK5SF0g" DesignTimeRectangle="868, 179, 64, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='www.icaionlineregistration.org says' role='dialog' /&gt;&lt;ctrl name='OK' role='push button' /&gt;" Guid="c818bac8-81e6-4759-94a0-3a1e6513bb28" InformativeScreenshot="ef959a7117d7722e0b35b2d465edc923.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/58TgVqVHYE6Tqt69RixQXg" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='ICAI - Google Chrome' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+                    </uix:NClick.Target>
+                  </uix:NClick>
+                  <Delay Duration="00:00:03" sap:VirtualizedContainerService.HintSize="452,123" sap2010:WorkflowViewState.IdRef="Delay_15" />
+                  <ui:InputDialog Options="{x:Null}" OptionsString="{x:Null}" DisplayName="Input Dialog" sap:VirtualizedContainerService.HintSize="452,275" sap2010:WorkflowViewState.IdRef="InputDialog_1" IsPassword="False" Label="Type your Number" Title="Values" TopMost="False">
+                    <ui:InputDialog.Result>
+                      <OutArgument x:TypeArguments="x:Int32">[count]</OutArgument>
+                    </ui:InputDialog.Result>
+                  </ui:InputDialog>
+                  <ui:InterruptibleWhile CurrentIndex="{x:Null}" DisplayName="While" sap:VirtualizedContainerService.HintSize="452,305" sap2010:WorkflowViewState.IdRef="InterruptibleWhile_2">
+                    <ui:InterruptibleWhile.Body>
+                      <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="450,174" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                        <sap:WorkflowViewStateService.ViewState>
+                          <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                          </scg:Dictionary>
+                        </sap:WorkflowViewStateService.ViewState>
+                        <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="416,114" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[&quot;Value of count is&quot;+count.ToString]" />
+                      </Sequence>
+                    </ui:InterruptibleWhile.Body>
+                    <ui:InterruptibleWhile.Condition>
+                      <VisualBasicValue x:TypeArguments="x:Boolean" DisplayName="Visual basic value" ExpressionText="count&gt;0" />
+                    </ui:InterruptibleWhile.Condition>
+                  </ui:InterruptibleWhile>
+                  <Assign sap:VirtualizedContainerService.HintSize="452,166" sap2010:WorkflowViewState.IdRef="Assign_1">
+                    <Assign.To>
+                      <OutArgument x:TypeArguments="x:Int32">[count]</OutArgument>
+                    </Assign.To>
+                    <Assign.Value>
+                      <InArgument x:TypeArguments="x:Int32">[count-1]</InArgument>
+                    </Assign.Value>
+                  </Assign>
+                </Sequence>
+              </ActivityAction>
+            </uix:NApplicationCard.Body>
+            <uix:NApplicationCard.OCREngine>
+              <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+                <ActivityFunc.Argument>
+                  <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                </ActivityFunc.Argument>
+              </ActivityFunc>
+            </uix:NApplicationCard.OCREngine>
+            <uix:NApplicationCard.TargetApp>
+              <uix:TargetApp Area="-8, -8, 1456, 868" BrowserType="Chrome" ContentHash="GEiVkstdEE25oPyyLncxFw" IconBase64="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" InformativeScreenshot="ef877241d1e468d707a552af8ddc9e83.jpg" Reference="KzB0r_nyAkqxiFHL-3QVnw/mGe9YmN5GEOFIeVgyfNw9Q" Selector="&lt;html app='chrome.exe' title='ICAI :: Login Page' /&gt;" Url="https://www.icaionlineregistration.org/admin_module/login.aspx" Version="V3">
+                <uix:TargetApp.SapInfo>
+                  <uix:SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+                </uix:TargetApp.SapInfo>
+              </uix:TargetApp>
+            </uix:NApplicationCard.TargetApp>
+          </uix:NApplicationCard>
+        </Sequence>
+      </FlowStep>
+    </Flowchart>
+  </Sequence>
+</Activity>

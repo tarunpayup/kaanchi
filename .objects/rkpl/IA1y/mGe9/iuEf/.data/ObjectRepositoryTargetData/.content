@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="yaerP6H19UaJ-lZ7Nq4Ypg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="icaionlineregistration.org/Admin_Module/Login.aspx" CVScreenId="4fe72c06-5749-4b6b-a16c-218d3cfee5dc" CvElementArea="692, 488, 84, 34" CvTextArea="713, 497, 42, 19" CvTextArgument="Login" CvType="Button" DesignTimeRectangle="694, 490, 80, 31" ElementType="Icon" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tableRow='8' tag='TABLE' /&gt;&lt;webctrl id='log_btn' tableRow='12' tag='INPUT' /&gt;" Guid="f3a47eeb-6293-4fff-8e49-cb9425e8b80d" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ICAI :: Login Page' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="15b3c9802fb698799516c3bd74977bc0.jpg" xmlns="">07QXMMBTlvEmcEPLWkX9Dqg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

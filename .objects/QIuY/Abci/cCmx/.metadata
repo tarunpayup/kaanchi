@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Client Data",
+  "Type": "Screen",
+  "Id": "cCmxEskm0UegpnbEFPh_7w",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/cCmxEskm0UegpnbEFPh_7w",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/AbciMpkYLUe9NyfhuHvH6A",
+  "Created": "2026-11-27T09:48:50.8874561Z",
+  "Updated": "2026-11-27T09:48:50.8874561Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryScreenData ContentHash="Jg3UyQrNdUWdITYhXNcucQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryScreenData.Data>
+    <TargetApp x:Key="TargetApp" Area="-8, -8, 1456, 868" BrowserType="Chrome" IconBase64="iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAGrSURBVDhPrVNNSwJRFG3Tv6gf4T9o46ZvaCitnIrRqYWB87SigpKg1kX2sQgSgxatgsCsTbZoVwspaOPOhaF9UNo4WL4T92WvJq1FdOBw33n3nsNlmNfQ8J/QdTQyBkcogJZ6pB7NfPcJhAx0BBnPBxnHb2QGzzGGdpt5chxNzODW9+Ff+MQYmmUAY5UwNWIxDsLxMcRgdJvj6AiSh3GO+bnqJqwSlgFBxhN0SUOEVOo94OIcSKft3FiXWyQ+AwJQ6HIixLEW4ZidqVm5lgEoMoBgMJ5kixzGChBYBYxIbaWesUTr81ObmdDrzCRHZ0z4l1/hj1RquVoRPZrpc2ZObOaB9qzS35aFpzOLhak7aD03IC3Z+uVc1eSRAWr3bdTTlcfudlF8xLOkBdLxfRPXl2VcX72IepUqY3r8Hp7uWwx25TdlwLDyEB5WHrC19iwCEgcWSO9smdjfK9k4azyKHnlkwIjLbNZcBUtzF6G5ChDVXa11tNddKHgHzCYZQPANWZ26WsrpqgXdU4KoarXadCnnUy37r/wBeihjWtkx5n1pqUut/PNj+iveAIHa8i0wX4AXAAAAAElFTkSuQmCC" Selector="&lt;html app='chrome.exe' title='Client Data' /&gt;" Url="https://docs.google.com/forms/d/e/1FAIpQLSdTSQvYpmbvDJMwgDzlmfi95QO9yYuFpq1W6Cjx_q61jxpBtw/viewform" Version="V3">
+      <TargetApp.SapInfo>
+        <SAPElementInfo IsSapSubsystem="False" WebAutomationFramework="Default" />
+      </TargetApp.SapInfo>
+      <imageRef attrName="InformativeScreenshot" originalValue="63c0e0104baa8a7d54940e8d70d2b5ee.jpg" xmlns="">0R6IndZ8vfU-cJeF_pFaD5A</imageRef>
+    </TargetApp>
+    <NInteractionMode x:Key="InteractionMode">DebuggerApi</NInteractionMode>
+  </ObjectRepositoryScreenData.Data>
+</ObjectRepositoryScreenData>

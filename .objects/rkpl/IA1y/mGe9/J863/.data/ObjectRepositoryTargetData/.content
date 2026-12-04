@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="6YvyDmYLFESn-Sj-UolXRg" Reference="KzB0r_nyAkqxiFHL-3QVnw/J863f_dMFU23tzw_m8KlAA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="icaionlineregistration.org/admin_module/login.aspx" DesignTimeRectangle="640, 332, 280, 37" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tableRow='6' tag='TABLE' /&gt;&lt;webctrl idx='2' tableRow='1' tag='INPUT' /&gt;" Guid="ae706b07-1961-4351-b427-3e140ac6d460" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ICAI :: Login Page' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="085e5223b40dc5e407f8bdc383e7f027.jpg" xmlns="">0lEjyKMbFI0-8RM0Z-hZ0FA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

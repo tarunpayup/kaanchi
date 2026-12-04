@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="V1L8aHX9IUyteMRqJKgOjw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="eportal.incometax.gov.in/iec/foservices" DesignTimeRectangle="203, 552, 337, 46" ElementType="Button" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl aaname='Continue' parentid='maincontentid' tag='BUTTON' type='' class='large-button-primary width marTop26' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Continue' /&gt;" Guid="4168997b-8faf-4495-862f-3fccdc08bac5" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.5998674980346383' title='Income Tax Portal, Government of India Password Page' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="328, 564, 65, 19" ElementType="Text" FuzzySelectorArgument="&lt;webctrl class='marR4' parentid='maincontentid' tag='SPAN' type='' aaname='Continue' matching:class='fuzzy' fuzzylevel:class='0.0' matching:parentid='fuzzy' fuzzylevel:parentid='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Continue' /&gt;" Guid="4c9f5740-777e-4a0e-a05b-4ce20330c461" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="6f47022a8ef27ce36390c6fd7df2508d.jpg" xmlns="">0QNnyCMdTHkqcE_BemiwoqQ</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

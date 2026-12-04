@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Download(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Q-Wq8rHTTEG2EpYgB-87Fw",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/Q-Wq8rHTTEG2EpYgB-87Fw",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/Mk28BEFiBU60alGoLdOHHA",
+  "Created": "2026-11-27T09:25:51.1479282Z",
+  "Updated": "2026-11-27T09:25:51.1479282Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

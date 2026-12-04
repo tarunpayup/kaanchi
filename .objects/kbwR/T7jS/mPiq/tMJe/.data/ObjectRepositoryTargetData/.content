@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="y-CNmhBe30WNFdE7_GOEnA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="traces.tdscpc.gov.in/auth/authBridge/dashboard" DesignTimeRectangle="274, 8, 256, 41" ElementType="TabPage" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='TDS Reconciliation Analysis and Correction Enabling System - Goo*' role='pane' /&gt;&lt;ctrl name='TDS Reconciliation Analysis and Correction Enabling System - Mem*' role='page tab' /&gt;" Guid="3da9ec17-7c62-480e-821c-83f8bf044d79" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='TDS Reconciliation Analysis and Correction Enabling System - Goo*' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="627e279f75f2c30674e5fba288b23f49.jpg" xmlns="">0tGgLyWh5502bDZ2-tnqefA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

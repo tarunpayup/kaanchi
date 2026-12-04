@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="ms5wYqs6102zdXRGRPFBjw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="eportal.incometax.gov.in/iec/foservices" DesignTimeRectangle="266, 227, 51, 48" ElementType="Container" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='mat-mdc-button-touch-target' parentid='e-File' tag='SPAN' /&gt;" Guid="7484db0d-573a-47fd-8c81-c0f7894ba8c2" ScopeSelectorArgument="&lt;html app='chrome.exe' htmlwindowname='0.016258219194168255' title='Income Tax Portal, Government of India File Income Tax Return' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="d4f391351291e03af41630f6988d8595.jpg" xmlns="">0AaJ21Jgl7UqXeI-0YTSgOA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

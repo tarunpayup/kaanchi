@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="7a3i1GZNNEiU65fPH3myTg" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="eportal.incometax.gov.in/iec/foservices" CVScreenId="ccaba6c1-e364-4b48-9b03-7a6af46bb8e6" CvElementArea="362, 90, 76, 43" CvTextArea="378, 105, 42, 14" CvTextArgument="Cancel" CvType="Button" DesignTimeRectangle="364, 93, 71, 38" ElementType="Button" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;ctrl name='Leave site?' role='dialog' /&gt;&lt;ctrl name='Cancel' role='push button' /&gt;" Guid="d7f1b16e-93b8-4950-a31e-c20fde3332eb" ScopeSelectorArgument="&lt;wnd app='chrome.exe' cls='Chrome_WidgetWin_1' title='Leave site?' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="edb53d7dd8eec51a572644bc2e7b30fb.jpg" xmlns="">0Tkw6l4i-K0GF24mCgnyh0w</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

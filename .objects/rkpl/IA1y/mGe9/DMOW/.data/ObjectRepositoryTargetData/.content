@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="n7tJlb8mu0uNtxBXQTyZfg" Reference="KzB0r_nyAkqxiFHL-3QVnw/DMOWKTmM6ki8VYhzbVNDiw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="icaionlineregistration.org/BatchForFeedbackCovid.aspx" DesignTimeRectangle="728, 468, 13, 13" ElementType="RadioButton" ElementVisibilityArgument="Interactive" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='radio' tag='INPUT' class='' aaname='Excellent' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' /&gt;" Guid="45b6d08d-1760-4bb3-bd65-1efe454ba017" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ICAI' /&gt;" SearchSteps="FuzzySelector" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target DesignTimeRectangle="744, 468, 57, 16" ElementType="Text" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl type='' tag='LABEL' class='' aaname='Excellent' matching:class='fuzzy' fuzzylevel:class='0.0' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' check:innerText='Excellent' /&gt;" Guid="46e60042-e879-4bd1-8e0d-da6e69f81808" SearchSteps="FuzzySelector" />
+          <Target DesignTimeRectangle="720, 296, 221, 96" ElementType="TableHeader" FuzzySelectorArgument="&lt;webctrl tag='TABLE' /&gt;&lt;webctrl aaname='Whether the faculty has taught the topics as per the session plan/syllabus of the day' type='' tag='TH' class='' matching:aaname='fuzzy' fuzzylevel:aaname='0.0' matching:class='fuzzy' fuzzylevel:class='0.0' check:innerText='Whether the faculty has taught the topics as per the session plan/syllabus of the day' /&gt;" Guid="3904b9ba-0551-494b-a455-931e6ef5fa41" SearchSteps="FuzzySelector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="59b81b18a03685d6a3cc8044118d0fce.jpg" xmlns="">0mkHdDfK2F0uu1WPgUUI7KA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

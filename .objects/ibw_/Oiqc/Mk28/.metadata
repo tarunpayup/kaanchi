@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Home  Income Tax Department",
+  "Type": "Screen",
+  "Id": "Mk28BEFiBU60alGoLdOHHA",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/Mk28BEFiBU60alGoLdOHHA",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/Oiqc6PPPyU-Tv3zMgyao6A",
+  "Created": "2026-11-27T09:06:43.6280195Z",
+  "Updated": "2026-11-27T09:06:43.6280195Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

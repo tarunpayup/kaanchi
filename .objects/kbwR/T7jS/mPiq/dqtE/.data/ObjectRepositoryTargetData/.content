@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="mdmIpr2q3EmJgaGV9DgRJw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="traces.tdscpc.gov.in/auth/authBridge/dashboard" CVScreenId="21a20aeb-cbe9-4685-840a-add1c362f762" CvElementArea="334, 352, 263, 260" CvType="Button" DesignTimeRectangle="335, 352, 261, 260" ElementType="Button" ElementVisibilityArgument="Interactive" Guid="6c7a952a-a78d-448d-b7de-5f47474b2f0c" ScopeSelectorArgument="&lt;html app='chrome.exe' title='TDS Reconciliation Analysis and Correction Enabling System' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="21a20aeb-cbe9-4685-840a-add1c362f762" CvTextArea="54, 272, 703, 19" CvTextArgument="Click &quot;Compliance under Income-tax Act, 1961&quot; for compliances related to Financial years up to F.Y 2025-26" CvType="Text" DesignTimeRectangle="54, 271, 703, 20" ElementType="Text" Guid="22fea1e6-2779-42b2-af6c-5433880e85c3" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="99bfd07715a1417bad30618a14475ee0.jpg" xmlns="">0c-MuBaaNyUe6aitfU4VL1A</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

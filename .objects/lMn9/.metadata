@@ -1,0 +1,12 @@
+﻿{
+  "Name": "TallyPrime",
+  "Type": "App",
+  "Id": "lMn9rlqnyEa4u8NN7x0W-A",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/lMn9rlqnyEa4u8NN7x0W-A",
+  "Created": "2026-12-03T06:11:08.8024809Z",
+  "Updated": "2026-12-03T06:11:08.8024809Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

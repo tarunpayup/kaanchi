@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="jYugJsn_iUiGHytUuXNLDg" Reference="KzB0r_nyAkqxiFHL-3QVnw/ga9rVHQOokilHpHVCLCOtQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="icaionlineregistration.org/dashboard.aspx" DesignTimeRectangle="300, 383, 112, 19" ElementType="Text" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl id='ContentFormArea' tag='TABLE' /&gt;&lt;webctrl id='HyperLink3' tableRow='1' tag='A' /&gt;" Guid="dae34ce8-f9a3-4ba4-8f6f-6932225985de" ScopeSelectorArgument="&lt;html app='chrome.exe' title='ICAI' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive">
+      <imageRef attrName="InformativeScreenshot" originalValue="978875546c4df5845916e378158ca03e.jpg" xmlns="">0I7nbqyMwVkG5J-aBFmAZEg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

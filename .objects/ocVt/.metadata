@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Compliance Portal",
+  "Type": "App",
+  "Id": "ocVtdk42S0W7xZL45DOp9A",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/ocVtdk42S0W7xZL45DOp9A",
+  "Created": "2026-11-27T09:32:42.0978569Z",
+  "Updated": "2026-11-27T09:32:42.0978569Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

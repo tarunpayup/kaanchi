@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Apply Course Registrati…",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "ga9rVHQOokilHpHVCLCOtQ",
+  "Reference": "KzB0r_nyAkqxiFHL-3QVnw/ga9rVHQOokilHpHVCLCOtQ",
+  "ParentRef": "KzB0r_nyAkqxiFHL-3QVnw/mGe9YmN5GEOFIeVgyfNw9Q",
+  "Created": "2026-12-03T10:16:06.6028646Z",
+  "Updated": "2026-12-03T10:16:06.6028646Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
